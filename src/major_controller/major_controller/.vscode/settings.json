@@ -1,0 +1,20 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/tarun/swarm_complete/install/urdf_description/lib/python3.10/site-packages",
+        "/home/tarun/swarm_complete/install/swarm_communication/lib/python3.10/site-packages",
+        "/home/tarun/swarm_complete/install/major_controller/lib/python3.10/site-packages",
+        "/home/tarun/swarm_complete/install/multi_bot_interfaces/local/lib/python3.10/dist-packages",
+        "/home/tarun/swarm_complete/install/deff_wheel/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/tarun/swarm_complete/install/urdf_description/lib/python3.10/site-packages",
+        "/home/tarun/swarm_complete/install/swarm_communication/lib/python3.10/site-packages",
+        "/home/tarun/swarm_complete/install/major_controller/lib/python3.10/site-packages",
+        "/home/tarun/swarm_complete/install/multi_bot_interfaces/local/lib/python3.10/dist-packages",
+        "/home/tarun/swarm_complete/install/deff_wheel/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

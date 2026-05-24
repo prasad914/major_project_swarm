@@ -1,0 +1,321 @@
+<?xml version="1.0" ?>
+<robot name="urdf" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+<xacro:property name="silver" value="Gazebo/Silver" />
+<xacro:property name="red" value="Gazebo/Red" />
+<xacro:property name="redglow" value="Gazebo/RedGlow" />
+<xacro:property name="blue" value="Gazebo/Blue" />
+<xacro:property name="transparent" value="Gazebo/GreyTransparent" />
+<xacro:property name="white" value="Gazebo/White" />
+<xacro:property name="black" value="Gazebo/Black" />
+<xacro:property name="green" value="Gazebo/Green" />
+<xacro:property name="gold" value="Gazebo/Gold" />
+
+<gazebo>
+  <plugin name="control" filename="libgazebo_ros_control.so"/>
+</gazebo>
+<gazebo reference="base_link">
+  <material>${transparent}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+  <gravity>true</gravity>
+</gazebo>
+
+<gazebo reference="left_motor_mount_1">
+  <material>${white}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="right_motor_mount_1">
+  <material>${white}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="left_motor_1">
+  <material>${silver}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="right_motor_1">
+  <material>${silver}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="left_motor_gold_1">
+  <material>${gold}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="right_motor_gold_1">
+  <material>${gold}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="right_wheel_centre_1">
+  <material>${white}</material>
+  <mu1>1</mu1>
+  <mu2>1</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="left_wheel_centre_1">
+  <material>${white}</material>
+  <mu1>1</mu1>
+  <mu2>1</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="left_wheel_rubber_1">
+  <material>${black}</material>
+  <kp>100000000.0</kp>
+  <kd>100000000.0</kd>
+  <slip1>0</slip1>
+  <slip2>0</slip2>
+  <fdir1>0 0 0</fdir1>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="right_wheel_rubber_1">
+  <material>${black}</material>
+  <kp>100000000.0</kp>
+  <kd>100000000.0</kd>
+  <slip1>0</slip1>
+  <slip2>0</slip2>
+  <fdir1>0 0 0</fdir1>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="female_header_1_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="female_header_2_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="esp_bottom_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="esp_top_1">
+  <material>${silver}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="buzzer_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="pcb_spacer_top_right_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="pcb_spacer_top_left_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="pcb_spacer_bottom_left_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="pcb_spacer_bottom_right_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="pcb_1">
+  <material>${green}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="power_pin_1">
+  <material>${green}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="power_socket_1">
+  <material>${green}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="buck_converter_1">
+  <material>${silver}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="driver_base_1">
+  <material>${red}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="driver_top_1">
+  <material>${silver}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="pla_frame_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="spacer_1_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="spacer_3_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="spacer_2_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="top_plate_1">
+  <material>${transparent}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="aruco_base_1">
+  <material>${white}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="aruco_black_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="aruco_white_1">
+  <material>${white}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="battery_1">
+  <material>${red}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="switch_black_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="switch_red_1">
+  <material>${red}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="castor_spacer_2_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="castor_spacer_1_1">
+  <material>${black}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="castor_wheel_1">
+  <material>${silver}</material>
+  <mu1>0.3</mu1>
+  <mu2>0.3</mu2> 
+  <kp>100000000.0</kp>
+  <kd>100000000.0</kd>
+  <gravity>true</gravity>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="rgb_led_base_1">
+  <material>${silver}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+<gazebo reference="rgb_led_top_1">
+  <material>${blue}</material>
+  <mu1>0</mu1>
+  <mu2>0</mu2>
+  <!-- <self_collide>true</self_collide> -->
+</gazebo>
+
+</robot>

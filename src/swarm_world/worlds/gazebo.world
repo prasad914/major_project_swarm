@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+
+    <sdf version="1.7">
+        <world name="default">  
+            <gui>
+                <camera name="initial_view">
+                    <pose> 3.6400 0 1.7500 0 0.55 3.14 </pose>
+                </camera>
+            </gui>
+            
+            <physics name='default_physics' default='0' type='ode'>
+                <max_step_size>0.001</max_step_size>
+                <real_time_update_rate>1000</real_time_update_rate>
+            </physics>
+            
+            <scene>
+                <shadows>false</shadows>
+                <ambient>0.5 0.5 0.5 1.0</ambient>
+                <grid>false</grid>
+                <origin_visual>false</origin_visual>    
+                <sky>        
+                    <time>12</time>
+                    <sunrise>10</sunrise>
+                    <sunset>21</sunset>
+                    <clouds>
+                        <humidity>0</humidity>
+                        <cloud_ambient>0.9 0.9 1.0 1.0</cloud_ambient>
+                    </clouds>        
+                </sky>
+            </scene>
+
+            <light type="directional" name="sun">
+                <pose>0 0 30 0 0 0</pose>
+                <cast_shadows>false</cast_shadows>
+                <diffuse>.9 .9 .9 1</diffuse>
+                <specular>.1 .1 .1 1</specular>
+                <attenuation>
+                    <range>20</range>
+                </attenuation>
+                <direction>-1 -1 -1</direction>
+            </light>
+
+            <include>
+                <uri>model://arena</uri>
+                <pose> 0 0 0.0251 0 0 0</pose>
+                <static>true</static>
+            </include>
+
+            <include>
+                <uri>model://e_camera</uri>
+                <pose>0 0 2.3 0 0 1.57</pose>
+
+            </include>
+
+            <!-- <include>
+                <uri>model://ric_model</uri>
+                <pose>-2 3.2 0.025 0 0 0</pose>
+            </include>
+     -->
+        </world>
+    </sdf>

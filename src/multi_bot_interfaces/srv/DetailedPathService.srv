@@ -1,0 +1,5 @@
+int8 idx
+---
+Vector3[] path
+float32[] cumulative_distance
+

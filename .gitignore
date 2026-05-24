@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pth
+*.pkl
+*.bag
+*.db
+build/
+install/
+log/
+.ros/

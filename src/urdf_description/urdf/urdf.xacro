@@ -1,0 +1,1167 @@
+<?xml version="1.0" ?>
+<robot name="urdf" xmlns:xacro="http://www.ros.org/wiki/xacro">
+<xacro:arg name="bot_name" default="bot"/>
+<xacro:include filename="$(find urdf_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find urdf_description)/urdf/urdf.trans" />
+<xacro:include filename="$(find urdf_description)/urdf/urdf.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.02263405215725458 7.884539367650377e-06 0.0025000000000000005" rpy="0 0 0"/>
+    <mass value="3.3479313865795725"/>
+    <inertia ixx="0.000276" iyy="0.000572" izz="0.000847" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>  
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="transparent"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="left_motor_mount_1">
+  <inertial>
+    <origin xyz="-0.013999987047469103 1.0597170745085815e-09 -0.007131782477483944" rpy="0 0 0"/>
+    <mass value="0.019764928155465784"/>
+    <inertia ixx="1e-06" iyy="2e-06" izz="2e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.00025 -0.0226 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_motor_mount_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.00025 -0.0226 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_motor_mount_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="right_motor_mount_1">
+  <inertial>
+    <origin xyz="-0.01399998716667896 4.597017211338539e-15 -0.007131782477478001" rpy="0 0 0"/>
+    <mass value="0.019764928155465773"/>
+    <inertia ixx="1e-06" iyy="2e-06" izz="2e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.00075 0.0226 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_motor_mount_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.00075 0.0226 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_motor_mount_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="left_motor_1">
+  <inertial>
+    <origin xyz="0.00945 -0.02755 0.0096" rpy="0 0 0"/>
+    <mass value="0.01"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.00945 -0.02755 0.0096" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_motor_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.00945 -0.02755 0.0096" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_motor_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="right_motor_1">
+  <inertial>
+    <origin xyz="0.01955 0.02755 0.0096" rpy="0 0 0"/>
+    <mass value="0.01"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.01955 0.02755 0.0096" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_motor_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.01955 0.02755 0.0096" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_motor_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="left_motor_gold_1">
+  <inertial>
+    <origin xyz="-0.00012682124355215332 -0.004054223731523615 0.00022306169673398223" rpy="0 0 0"/>
+    <mass value="0.0029166738077481785"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.01425 -0.03735 0.006001" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_motor_gold_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="gold"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.01425 -0.03735 0.006001" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_motor_gold_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="right_motor_gold_1">
+  <inertial>
+    <origin xyz="-0.0001268467170701202 0.004054224565805495 -0.0002223837414534165" rpy="0 0 0"/>
+    <mass value="0.0029166738077481876"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.01475 0.03735 0.006" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_motor_gold_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="gold"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.01475 0.03735 0.006" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_motor_gold_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="right_wheel_centre_1">
+  <inertial>
+    <origin xyz="-4.707286377150788e-07 0.004655232006637512 -1.6076031297595876e-05" rpy="0 0 0"/>
+    <mass value="0.018702344329975827"/>
+    <inertia ixx="1e-06" iyy="2e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.014749 0.04745 0.0061" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_wheel_centre_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.014749 0.04745 0.0061" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_wheel_centre_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="left_wheel_centre_1">
+  <inertial>
+    <origin xyz="-4.0542968550785763e-07 -0.004655231172352607 -3.4289404399483366e-05" rpy="0 0 0"/>
+    <mass value="0.01870234432997586"/>
+    <inertia ixx="1e-06" iyy="2e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.014249 -0.04745 0.00585" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_wheel_centre_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.014249 -0.04745 0.00585" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_wheel_centre_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="left_wheel_rubber_1">
+  <inertial>
+    <origin xyz="-4.0635325310352244e-07 -0.002799989842682017 6.164122793011345e-08" rpy="0 0 0"/>
+    <mass value="0.11224265143916765"/>
+    <inertia ixx="2.1e-05" iyy="3.5e-05" izz="2.1e-05" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.014249 -0.0434 0.00585" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_wheel_rubber_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <collision>
+    <origin xyz="0.014249 -0.0434 0.00585" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/left_wheel_rubber_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_wheel_rubber_1">
+  <inertial>
+    <origin xyz="-4.7165220535064223e-07 0.006950009323254104 -4.2812171942557126e-07" rpy="0 0 0"/>
+    <mass value="0.11224265143916777"/>
+    <inertia ixx="2.1e-05" iyy="3.5e-05" izz="2.1e-05" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.014749 0.04755 0.00615" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_wheel_rubber_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <collision>
+    <origin xyz="0.014749 0.04755 0.00615" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/right_wheel_rubber_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="female_header_1_1">
+  <inertial>
+    <origin xyz="-0.00014595123449463038 0.08039674387510946 0.01574833389447167" rpy="0 0 0"/>
+    <mass value="0.013941982036836309"/>
+    <inertia ixx="3e-06" iyy="1e-06" izz="3e-06" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.03048 0.07913 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/female_header_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.03048 0.07913 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/female_header_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="female_header_2_1">
+  <inertial>
+    <origin xyz="-0.00014595123449463471 0.08039674387510946 0.015748333894471667" rpy="0 0 0"/>
+    <mass value="0.01394198203683631"/>
+    <inertia ixx="3e-06" iyy="1e-06" izz="3e-06" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.00762 0.07913 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/female_header_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.00762 0.07913 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/female_header_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="esp_bottom_1">
+  <inertial>
+    <origin xyz="-0.011420848362088204 -0.024017808661405605 0.002728770578775474" rpy="0 0 0"/>
+    <mass value="0.019787043244432277"/>
+    <inertia ixx="4e-06" iyy="1e-06" izz="5e-06" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.007768 -0.02548 -0.0263" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/esp_bottom_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.007768 -0.02548 -0.0263" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/esp_bottom_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="esp_top_1">
+  <inertial>
+    <origin xyz="-4.499985574234894e-06 0.018609846353056982 0.0003498049432809902" rpy="0 0 0"/>
+    <mass value="0.010243231888837865"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="2e-06" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.019188 0.022757 -0.03046" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/esp_top_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.019188 0.022757 -0.03046" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/esp_top_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="buzzer_1">
+  <inertial>
+    <origin xyz="-8.063856819714998e-07 2.757586281227492e-06 0.002895362493377185" rpy="0 0 0"/>
+    <mass value="0.0025088046966448493"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.01778 -0.02159 -0.01265" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/buzzer_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.01778 -0.02159 -0.01265" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/buzzer_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="pcb_spacer_top_right_1">
+  <inertial>
+    <origin xyz="-1.5390466678866233e-14 -6.938893903907228e-17 0.0029999999999999914" rpy="0 0 0"/>
+    <mass value="0.00043595035482509183"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0375 0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_top_right_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0375 0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_top_right_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="pcb_spacer_top_left_1">
+  <inertial>
+    <origin xyz="-1.539740557277014e-14 -3.469446951953614e-17 0.0029999999999999914" rpy="0 0 0"/>
+    <mass value="0.00043595035482509183"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0375 -0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_top_left_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0375 -0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_top_left_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="pcb_spacer_bottom_left_1">
+  <inertial>
+    <origin xyz="-1.544597783009749e-14 -2.0816681711721685e-17 0.003000000000000019" rpy="0 0 0"/>
+    <mass value="0.00043595035482509183"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.0375 -0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_bottom_left_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.0375 -0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_bottom_left_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="pcb_spacer_bottom_right_1">
+  <inertial>
+    <origin xyz="-1.5459855617905305e-14 -5.204170427930421e-17 0.003000000000000019" rpy="0 0 0"/>
+    <mass value="0.00043595035482509183"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.0375 0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_bottom_right_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.0375 0.0275 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_spacer_bottom_right_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="pcb_1">
+  <inertial>
+    <origin xyz="-0.03749999999999618 0.027500000000000763 0.000799999999999957" rpy="0 0 0"/>
+    <mass value="0.05636907141187359"/>
+    <inertia ixx="1.7e-05" iyy="3.1e-05" izz="4.8e-05" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0375 0.0275 -0.011" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="green"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0375 0.0275 -0.011" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pcb_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="power_pin_1">
+  <inertial>
+    <origin xyz="0.002842769431856809 -0.0014056224837342701 0.013124129706354643" rpy="0 0 0"/>
+    <mass value="0.0004703351975721426"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.02794 0.02833 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/power_pin_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="green"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.02794 0.02833 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/power_pin_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="power_socket_1">
+  <inertial>
+    <origin xyz="-0.0025400001066272285 -0.00508984657703359 -0.0012360038498504568" rpy="0 0 0"/>
+    <mass value="0.0008925606926393408"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.03302 0.03304 -0.0163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/power_socket_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="green"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.03302 0.03304 -0.0163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/power_socket_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="buck_converter_1">
+  <inertial>
+    <origin xyz="-0.0036123703259008204 0.10574938254180064 0.013765346011644374" rpy="0 0 0"/>
+    <mass value="0.0015092266474236065"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0254 0.08167 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/buck_converter_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0254 0.08167 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/buck_converter_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="driver_base_1">
+  <inertial>
+    <origin xyz="-0.008614071259745665 0.059897903999389594 0.010040173484790308" rpy="0 0 0"/>
+    <mass value="0.00630166988781776"/>
+    <inertia ixx="0.0" iyy="0.0" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.01778 0.06135 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/driver_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="red"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.01778 0.06135 -0.0034" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/driver_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="driver_top_1">
+  <inertial>
+    <origin xyz="-0.014548450745392792 -0.012198209637086895 0.00198701978047036" rpy="0 0 0"/>
+    <mass value="0.003610542917497905"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0198 -0.01065 -0.01428" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/driver_top_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0198 -0.01065 -0.01428" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/driver_top_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="pla_frame_1">
+  <inertial>
+    <origin xyz="-0.019653670088417237 2.8126019012176466e-07 0.00774643380674993" rpy="0 0 0"/>
+    <mass value="0.17162848328794172"/>
+    <inertia ixx="0.000185" iyy="4.5e-05" izz="0.000202" ixy="-0.0" iyz="0.0" ixz="0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.08 0.0 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pla_frame_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.08 0.0 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/pla_frame_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="spacer_1_1">
+  <inertial>
+    <origin xyz="-0.005501749999999972 1.5411283360577954e-14 0.015" rpy="0 0 0"/>
+    <mass value="0.002179751774125474"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.023494 0.043 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/spacer_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.023494 0.043 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/spacer_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="spacer_3_1">
+  <inertial>
+    <origin xyz="-0.0055017499999999685 1.5432100042289676e-14 0.015" rpy="0 0 0"/>
+    <mass value="0.002179751774125474"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.023494 -0.043 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/spacer_3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.023494 -0.043 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/spacer_3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="spacer_2_1">
+  <inertial>
+    <origin xyz="-1.5432100042289676e-14 7.403268857589007e-08 0.014999999999999989" rpy="0 0 0"/>
+    <mass value="0.0021797517741254753"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.045235 -0.0 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/spacer_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.045235 -0.0 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/spacer_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="top_plate_1">
+  <inertial>
+    <origin xyz="0.05539065655058012 0.00016631183351199856 0.0025000000000000022" rpy="0 0 0"/>
+    <mass value="0.043387137488960954"/>
+    <inertia ixx="4.3e-05" iyy="4.4e-05" izz="8.7e-05" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.045235 -0.0 -0.035" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/top_plate_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="transparent"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.045235 -0.0 -0.035" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/top_plate_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="aruco_base_1">
+  <inertial>
+    <origin xyz="-0.02349999999999993 -0.03349992596731149 0.001109891468630872" rpy="0 0 0"/>
+    <mass value="0.1910139625538106"/>
+    <inertia ixx="0.000141" iyy="7.1e-05" izz="0.000209" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.006 -0.0335 -0.04" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/aruco_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.006 -0.0335 -0.04" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/aruco_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+<link name="aruco_black_1">
+  <inertial>
+    <origin xyz="-0.02538095238095231 -0.026309449776835258 0.0015000000000000013" rpy="0 0 0"/>
+    <mass value="0.04952826666666663"/>
+    <inertia ixx="1.3e-05" iyy="1.3e-05" izz="2.6e-05" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0085 -0.026 -0.042" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/$(arg bot_name)_aruco_black.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0085 -0.026 -0.042" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/$(arg bot_name)_aruco_black.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="aruco_white_1">
+  <inertial>
+    <origin xyz="0.010833333333333393 0.009750407366021877 0.0" rpy="0 0 0"/>
+    <mass value="0.014150933333333336"/>
+    <inertia ixx="2e-06" iyy="1e-06" izz="2e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.0305 0.008667 -0.0435" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/$(arg bot_name)_aruco_white.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="0.0305 0.008667 -0.0435" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/$(arg bot_name)_aruco_white.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+
+<link name="battery_1">
+  <inertial>
+    <origin xyz="-0.016999999999999967 -5.640561802355837e-17 0.0085" rpy="0 0 0"/>
+    <mass value="0.53576020000000006"/>
+    <inertia ixx="0.000161" iyy="4e-05" izz="0.000186" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>f
+    <origin xyz="-0.075 2.7e-05 -0.0076" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/battery_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="red"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.075 2.7e-05 -0.0076" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/battery_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="switch_black_1">
+  <inertial>
+    <origin xyz="-2.1716983926445277e-08 5.920516066969944e-07 0.00019001813349969754" rpy="0 0 0"/>
+    <mass value="0.015552090906089023"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0305 0.01 -0.04" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/switch_black_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0305 0.01 -0.04" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/switch_black_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="switch_red_1">
+  <inertial>
+    <origin xyz="5.204170427930421e-17 7.403279499162974e-08 0.0009613236893572033" rpy="0 0 0"/>
+    <mass value="0.0019290924819433432"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0305 0.01 -0.0456" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/switch_red_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="red"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.0305 0.01 -0.0456" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/switch_red_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="castor_spacer_2_1">
+  <inertial>
+    <origin xyz="-2.552615923565038e-07 1.724239721487275e-08 -0.002999999999999999" rpy="0 0 0"/>
+    <mass value="0.0004359503548250919"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.060012 -0.0205 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/castor_spacer_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.060012 -0.0205 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/castor_spacer_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="castor_spacer_1_1">
+  <inertial>
+    <origin xyz="-2.5526159239813717e-07 -1.7242397266914455e-08 -0.003" rpy="0 0 0"/>
+    <mass value="0.0004359503548250918"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.060012 0.0205 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/castor_spacer_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.060012 0.0205 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/castor_spacer_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="castor_wheel_1">
+  <inertial>
+    <origin xyz="-1.200729573511139e-05 0.02050000000000042 -0.008013647627347017" rpy="0 0 0"/>
+    <mass value="0.09111730660860086"/>
+    <inertia ixx="7e-06" iyy="7e-06" izz="1e-05" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.060012 0.0205 0.006" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/castor_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.060012 0.0205 0.006" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/castor_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="rgb_led_base_1">
+  <inertial>
+    <origin xyz="4.5102810375396984e-17 -0.00019457057004816994 -0.008054839442928986" rpy="0 0 0"/>
+    <mass value="0.0005599596843695361"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.03 -0.011 -0.035" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/rgb_led_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.03 -0.011 -0.035" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/rgb_led_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<link name="rgb_led_top_1">
+  <inertial>
+    <origin xyz="1.9707499521182115e-13 7.403278706220873e-08 0.0034089901477831197" rpy="0 0 0"/>
+    <mass value="0.0010429760360683377"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.03 -0.010775 -0.035" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/rgb_led_top_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="blue"/>
+  </visual>
+  <!-- <collision>
+    <origin xyz="-0.03 -0.010775 -0.035" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find urdf_description)/meshes/rgb_led_top_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision> -->
+</link>
+
+<joint name="left_motor_mount_joint" type="fixed">
+  <origin xyz="-0.00025 0.0226 0.0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="left_motor_mount_1"/>
+</joint>
+
+<joint name="right_motor_mount_joint" type="fixed">
+  <origin xyz="-0.00075 -0.0226 0.0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="right_motor_mount_1"/>
+</joint>
+
+<joint name="left_motor_joint" type="fixed">
+  <origin xyz="-0.0092 0.00495 -0.0096" rpy="0 0 0"/>
+  <parent link="left_motor_mount_1"/>
+  <child link="left_motor_1"/>
+</joint>
+
+<joint name="right_motor_joint" type="fixed">
+  <origin xyz="-0.0188 -0.00495 -0.0096" rpy="0 0 0"/>
+  <parent link="right_motor_mount_1"/>
+  <child link="right_motor_1"/>
+</joint>
+
+<joint name="left_motor_gold_joint" type="fixed">
+  <origin xyz="-0.0048 0.0098 0.003599" rpy="0 0 0"/>
+  <parent link="left_motor_1"/>
+  <child link="left_motor_gold_1"/>
+</joint>
+
+<joint name="right_motor_gold_joint" type="fixed">
+  <origin xyz="0.0048 -0.0098 0.0036" rpy="0 0 0"/>
+  <parent link="right_motor_1"/>
+  <child link="right_motor_gold_1"/>
+</joint>
+
+<joint name="right_wheel_centre_joint" type="continuous">
+  <origin xyz="0.004801 -0.0199 0.0035" rpy="0 0 0"/>
+  <parent link="right_motor_1"/>
+  <child link="right_wheel_centre_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_wheel_centre_joint" type="continuous">
+  <origin xyz="-0.004799 0.0199 0.00375" rpy="0 0 0"/>
+  <parent link="left_motor_1"/>
+  <child link="left_wheel_centre_1"/>
+  <axis xyz="0.0 1.0 -0.0"/>
+</joint>
+
+<joint name="left_wheel_rubber_joint" type="fixed">
+  <origin xyz="0.0 -0.00405 0.0" rpy="0 0 0"/>
+  <parent link="left_wheel_centre_1"/>
+  <child link="left_wheel_rubber_1"/>
+</joint>
+
+<joint name="right_wheel_rubber_joint" type="fixed">
+  <origin xyz="0.0 -0.0001 -5e-05" rpy="0 0 0"/>
+  <parent link="right_wheel_centre_1"/>
+  <child link="right_wheel_rubber_1"/>
+</joint>
+
+<joint name="female_header_1_joint" type="fixed">
+  <origin xyz="-0.06798 -0.05163 -0.0076" rpy="0 0 0"/>
+  <parent link="pcb_1"/>
+  <child link="female_header_1_1"/>
+</joint>
+
+<joint name="female_header_2_joint" type="fixed">
+  <origin xyz="-0.04512 -0.05163 -0.0076" rpy="0 0 0"/>
+  <parent link="pcb_1"/>
+  <child link="female_header_2_1"/>
+</joint>
+
+<joint name="esp_bottom_joint" type="fixed">
+  <origin xyz="-0.000148 0.10461 0.0229" rpy="0 0 0"/>
+  <parent link="female_header_2_1"/>
+  <child link="esp_bottom_1"/>
+</joint>
+
+<joint name="esp_top_joint" type="fixed">
+  <origin xyz="-0.01142 -0.048237 0.00416" rpy="0 0 0"/>
+  <parent link="esp_bottom_1"/>
+  <child link="esp_top_1"/>
+</joint>
+
+<joint name="buzzer_joint" type="fixed">
+  <origin xyz="-0.05528 0.04909 0.00165" rpy="0 0 0"/>
+  <parent link="pcb_1"/>
+  <child link="buzzer_1"/>
+</joint>
+
+<joint name="pcb_spacer_top_right_joint" type="fixed">
+  <origin xyz="0.0375 -0.0275 0.005" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="pcb_spacer_top_right_1"/>
+</joint>
+
+<joint name="pcb_spacer_top_left_joint" type="fixed">
+  <origin xyz="0.0375 0.0275 0.005" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="pcb_spacer_top_left_1"/>
+</joint>
+
+<joint name="pcb_spacer_bottom_left_joint" type="fixed">
+  <origin xyz="-0.0375 0.0275 0.005" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="pcb_spacer_bottom_left_1"/>
+</joint>
+
+<joint name="pcb_spacer_bottom_right_joint" type="fixed">
+  <origin xyz="-0.0375 -0.0275 0.005" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="pcb_spacer_bottom_right_1"/>
+</joint>
+
+<joint name="pcb_joint" type="fixed">
+  <origin xyz="0.0 0.0 0.006" rpy="0 0 0"/>
+  <parent link="pcb_spacer_top_right_1"/>
+  <child link="pcb_1"/>
+</joint>
+
+<joint name="power_pin_joint" type="fixed">
+  <origin xyz="-0.00956 -0.00083 -0.0076" rpy="0 0 0"/>
+  <parent link="pcb_1"/>
+  <child link="power_pin_1"/>
+</joint>
+
+<joint name="power_socket_joint" type="fixed">
+  <origin xyz="0.00508 -0.00471 0.0129" rpy="0 0 0"/>
+  <parent link="power_pin_1"/>
+  <child link="power_socket_1"/>
+</joint>
+
+<joint name="buck_converter_joint" type="fixed">
+  <origin xyz="-0.0121 -0.05417 -0.0076" rpy="0 0 0"/>
+  <parent link="pcb_1"/>
+  <child link="buck_converter_1"/>
+</joint>
+
+<joint name="driver_base_joint" type="fixed">
+  <origin xyz="-0.01972 -0.03385 -0.0076" rpy="0 0 0"/>
+  <parent link="pcb_1"/>
+  <child link="driver_base_1"/>
+</joint>
+
+<joint name="driver_top_joint" type="fixed">
+  <origin xyz="0.00202 0.072 0.01088" rpy="0 0 0"/>
+  <parent link="driver_base_1"/>
+  <child link="driver_top_1"/>
+</joint>
+
+<joint name="pla_frame_joint" type="fixed">
+  <origin xyz="0.08 0.0 0.005" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="pla_frame_1"/>
+</joint>
+
+<joint name="spacer_1_joint" type="fixed">
+  <origin xyz="-0.056506 -0.043 0.0" rpy="0 0 0"/>
+  <parent link="pla_frame_1"/>
+  <child link="spacer_1_1"/>
+</joint>
+
+<joint name="spacer_3_joint" type="fixed">
+  <origin xyz="-0.056506 0.043 0.0" rpy="0 0 0"/>
+  <parent link="pla_frame_1"/>
+  <child link="spacer_3_1"/>
+</joint>
+
+<joint name="spacer_2_joint" type="fixed">
+  <origin xyz="-0.045235 0.0 0.005" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="spacer_2_1"/>
+</joint>
+
+<joint name="top_plate_joint" type="fixed">
+  <origin xyz="0.0 0.0 0.03" rpy="0 0 0"/>
+  <parent link="spacer_2_1"/>
+  <child link="top_plate_1"/>
+</joint>
+
+<joint name="aruco_base_joint" type="fixed">
+  <origin xyz="0.051235 0.0335 0.005" rpy="0 0 0"/>
+  <parent link="top_plate_1"/>
+  <child link="aruco_base_1"/>
+</joint>
+
+<joint name="aruco_black_joint" type="fixed">
+  <origin xyz="0.0025 -0.0075 0.002" rpy="0 0 0"/>
+  <parent link="aruco_base_1"/>
+  <child link="aruco_black_1"/>
+</joint>
+
+<joint name="aruco_white_joint" type="fixed">
+  <origin xyz="-0.039 -0.034667 0.0015" rpy="0 0 0"/>
+  <parent link="aruco_black_1"/>
+  <child link="aruco_white_1"/>
+</joint>
+
+<joint name="battery_joint" type="fixed">
+  <origin xyz="-0.005 -2.7e-05 0.0026" rpy="0 0 0"/>
+  <parent link="pla_frame_1"/>
+  <child link="battery_1"/>
+</joint>
+
+<joint name="switch_black_joint" type="fixed">
+  <origin xyz="0.075735 -0.01 0.005" rpy="0 0 0"/>
+  <parent link="top_plate_1"/>
+  <child link="switch_black_1"/>
+</joint>
+
+<joint name="switch_red_joint" type="fixed">
+  <origin xyz="0.0 0.0 0.0056" rpy="0 0 0"/>
+  <parent link="switch_black_1"/>
+  <child link="switch_red_1"/>
+</joint>
+
+<joint name="castor_spacer_joint_2" type="fixed">
+  <origin xyz="0.060012 0.0205 0.0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="castor_spacer_2_1"/>
+</joint>
+
+<joint name="castor_spacer_joint_1" type="fixed">
+  <origin xyz="0.060012 -0.0205 0.0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="castor_spacer_1_1"/>
+</joint>
+
+<joint name="castor_wheel_joint" type="fixed">
+  <origin xyz="0.0 0.0 -0.006" rpy="0 0 0"/>
+  <parent link="castor_spacer_1_1"/>
+  <child link="castor_wheel_1"/>
+</joint>
+
+<joint name="rgb_led_base_joint" type="fixed">
+  <origin xyz="0.075235 0.011 0.0" rpy="0 0 0"/>
+  <parent link="top_plate_1"/>
+  <child link="rgb_led_base_1"/>
+</joint>
+
+<joint name="rgb_led_top_joint" type="fixed">
+  <origin xyz="0.0 -0.000225 0.0" rpy="0 0 0"/>
+  <parent link="rgb_led_base_1"/>
+  <child link="rgb_led_top_1"/>
+</joint>
+<gazebo>
+
+  <plugin name='diff_drive' filename='libgazebo_ros_diff_drive.so'>
+    <ros>
+      <namespace>$(arg bot_name)</namespace>
+      <remapping>cmd_vel:=cmd_vel</remapping>
+      <remapping>odom:=odom</remapping>
+    </ros>
+
+    <!-- wheels -->
+    <left_joint>left_wheel_centre_joint</left_joint>
+    <right_joint>right_wheel_centre_joint</right_joint>
+
+    <!-- kinematics -->
+    <wheel_separation>0.1</wheel_separation>
+    <wheel_diameter>0.044</wheel_diameter>
+
+    <!-- limits -->
+    <max_wheel_torque>5</max_wheel_torque>
+    <max_wheel_acceleration>1.0</max_wheel_acceleration>
+
+    <!-- output -->
+    <publish_odom>true</publish_odom>
+    <publish_odom_tf>true</publish_odom_tf>
+    <publish_wheel_tf>true</publish_wheel_tf>
+
+    <odometry_frame>odom</odometry_frame>
+    <robot_base_frame>base_link</robot_base_frame>
+  </plugin>
+  </gazebo>
+
+</robot>

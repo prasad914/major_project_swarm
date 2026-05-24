@@ -1,0 +1,123 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="e_camera">
+    <link name="camera_1_link">
+      <gravity>false</gravity>
+      <inertial>
+        <mass>0.1</mass>
+        <inertia>
+          <ixx>0.000166667</ixx>
+          <iyy>0.000166667</iyy>
+          <izz>0.000166667</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://e_camera/meshes/base_link.stl</uri>
+            <scale>0.005 0.005 0.005</scale>
+          </mesh>
+        </geometry>
+      </collision>
+
+      <visual name="visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://e_camera/meshes/base_link.stl</uri>
+            <scale>0.005 0.005 0.005</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1.0</ambient>
+          <diffuse>0 0 0 1.0</diffuse>
+          <specular>0.0 0.0 0.0 1.0</specular>
+          <emissive>0.0 0.0 0.0 1.0</emissive>
+        </material>
+      </visual>
+
+      <sensor name='camera' type='camera'>
+        <pose>0 0 0 1.57 1.57 1.57</pose>
+        <visualize>false</visualize>
+        <update_rate>100</update_rate>
+        <camera name='camera_1'>
+            <horizontal_fov>1.0</horizontal_fov>
+            <aspect_ratio>2.0</aspect_ratio>
+            
+            <image>
+                <width>1000</width>
+							  <height>1000</height>
+                <format>R8G8B8</format>
+            </image>
+            <clip>
+                <near>0.2</near>
+                <far>800</far>
+            </clip>
+        </camera>
+        <plugin name='camera_control' filename='libgazebo_ros_camera.so'>
+						<alwaysOn>true</alwaysOn>
+						<updateRate>100</updateRate>
+						<cameraName>gazebo/overhead_cam</cameraName>
+						<imageTopicName>image_rect_color</imageTopicName>
+						<cameraInfoTopicName>camera_info</cameraInfoTopicName>
+						<frameName>overhead_cam_frame</frameName>
+				</plugin>
+        <always_on>1</always_on>
+				<update_rate>100</update_rate>
+				        
+      </sensor>
+
+    </link>
+    
+    <link name="camera_lens">
+      <gravity>false</gravity>
+      <inertial>
+        <mass>0.1</mass>
+        <inertia>
+          <ixx>0.000166667</ixx>
+          <iyy>0.000166667</iyy>
+          <izz>0.000166667</izz>
+        </inertia>
+      </inertial>
+
+
+      <collision name="collision_lens">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://e_camera/meshes/camera_lens_1.stl</uri>
+            <scale>0.005 0.005 0.005</scale>
+          </mesh>
+        </geometry>
+      </collision>
+
+      <visual name="visual_lens">
+        <color rgba="1 1 1 1" /> 
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://e_camera/meshes/camera_lens_1.stl</uri>
+            <scale>0.005 0.005 0.005</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.7 0.7 0.7 1.0</ambient>
+          <diffuse>1.0 1.0 1.0 1.0</diffuse>
+          <specular>0.0 0.0 0.0 1.0</specular>
+          <emissive>0.0 0.0 0.0 1.0</emissive>
+        </material>
+      </visual>
+
+    </link>
+
+    <joint name="base_joint" type="fixed">
+      <parent>camera_1_link</parent>
+      <child>camera_lens</child>
+      <pose>0 0 0 0 0 0</pose>
+    </joint>
+
+  </model>
+
+</sdf>

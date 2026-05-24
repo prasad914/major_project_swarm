@@ -1,0 +1,329 @@
+<?xml version='1.0'?>
+<sdf version='1.7'>
+  <model name='testing'>
+    <link name='footprint'>
+
+      <inertial>
+        <pose>2.86079 1.54593 1.55083 0 -0 0</pose>
+        <mass>136983</mass>
+        <inertia>
+          <ixx>713983</ixx>
+          <ixy>-113851</ixy>
+          <ixz>-26208</ixz>
+          <iyy>1.09783e+06</iyy>
+          <iyz>48716.3</iyz>
+          <izz>1.67035e+06</izz>
+        </inertia>
+      </inertial>
+
+      <collision name='footprint_fixed_joint_lump__base_link_collision'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/base_link.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <!-- <collision name='footprint_fixed_joint_lump__bottom_wall_1_collision_1'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/bottom_wall_1.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__black_1_collision_2'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/black_1.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__white_1_collision_3'>
+        <pose>-0 -0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/white_1.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__glass_1_collision_4'>
+        <pose>-0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/glass_1.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__curtain_1_collision_5'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/curtain_1.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__top_wall_1_collision_6'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/top_wall_1.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__door_1_collision_7'>
+        <pose>-0 -0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/door_1.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__door_latch__1_collision_8'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/door_latch__1.stl</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+
+      <collision name='footprint_fixed_joint_lump__door_latch_1_collision_9'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/door_latch_1.stl</uri>
+          </mesh>
+        </geometry>
+      </collision> -->
+
+      <visual name='footprint_fixed_joint_lump__base_link_visual'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/base_link.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.5 0 1.0</ambient>
+          <diffuse>1 0.5 0 1.0</diffuse>
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__bottom_wall_1_visual_1'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/bottom_wall_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.8 0.85 1.0</ambient>
+          <diffuse>1 0.8 0.85 1.0</diffuse>
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__black_1_visual_2'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/black_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1.0</ambient>
+          <diffuse>0 0 0 1.0</diffuse>
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__white_1_visual_3'>
+        <pose>-0 -0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/white_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1.0</ambient>
+          <diffuse>1 1 1 1.0</diffuse>
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__glass_1_visual_4'>
+        <pose>-0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/glass_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.5 0.5 0.5 0.3</ambient>
+          <diffuse>0.5 0.5 0.5 0.3</diffuse>
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__curtain_1_visual_5'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/curtain_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.65 0 1</ambient>
+          <diffuse>1 0.65 0 1</diffuse>  
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__top_wall_1_visual_6'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/top_wall_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 0.99 0.81 1</ambient>
+          <diffuse>1 0.99 0.81 1</diffuse>  
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__door_1_visual_7'>
+        <pose>-0 -0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/door_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.85 0.80 0 1</ambient>
+          <diffuse>0.85 0.80 0 1</diffuse>  
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__door_latch__1_visual_8'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/door_latch__1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.7 0.7 0.7 1</ambient>
+          <diffuse>0.7 0.7 0.7 1</diffuse> 
+        </material>
+      </visual>
+
+      <visual name='footprint_fixed_joint_lump__door_latch_1_visual_9'>
+        <pose>0 0 0 1.57079632679 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://ric_model/meshes/door_latch_1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.7 0.7 0.7 1</ambient>
+          <diffuse>0.7 0.7 0.7 1</diffuse> 
+        </material>
+      </visual>
+
+    </link>
+
+    <static>1</static>
+
+  </model>
+  
+</sdf>
